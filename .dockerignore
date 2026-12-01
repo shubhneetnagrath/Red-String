@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.env*
+uploads
+.venv
+__pycache__
+.pytest_cache
+reference.png
+audit.json
+
+*.sqlite
+*.sqlite-*
+red-string-theory.zip

@@ -1,0 +1,198 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --crimson: #b51f3a;
+  --crimson-deep: #8e1730;
+  --burgundy: #74152d;
+  --burgundy-dark: #4e0e1e;
+  --blush: #f5d8e0;
+  --blush-soft: #fbeaef;
+  --cream: #faf7f6;
+  --ink: #190c12;
+  --ink-soft: #2a1820;
+  --paper: #fffdfc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(181, 31, 58, 0.18);
+  color: var(--burgundy-dark);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(181, 31, 58, 0.28);
+  border-radius: 999px;
+  border: 2px solid var(--cream);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(181, 31, 58, 0.45);
+}
+
+/* Typography helpers */
+.font-display {
+  font-family: "Playfair Display", Georgia, serif;
+}
+.font-serif {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.serif-quote {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  letter-spacing: 0.01em;
+}
+
+.eyelet {
+  font-family: "Inter", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: var(--crimson);
+}
+
+/* Glass surfaces */
+.glass {
+  background: linear-gradient(
+    160deg,
+    rgba(255, 253, 252, 0.86),
+    rgba(251, 234, 239, 0.62)
+  );
+  backdrop-filter: blur(14px) saturate(120%);
+  -webkit-backdrop-filter: blur(14px) saturate(120%);
+  border: 1px solid rgba(181, 31, 58, 0.1);
+}
+
+.glass-dark {
+  background: linear-gradient(
+    160deg,
+    rgba(25, 12, 18, 0.82),
+    rgba(40, 18, 26, 0.7)
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(245, 216, 224, 0.12);
+}
+
+.card {
+  background: var(--paper);
+  border: 1px solid rgba(181, 31, 58, 0.1);
+  border-radius: 22px;
+  box-shadow: 0 18px 50px -22px rgba(116, 21, 45, 0.32);
+}
+
+.hairline {
+  border-color: rgba(181, 31, 58, 0.12);
+}
+
+/* Thread texture divider */
+.thread-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(181, 31, 58, 0.45),
+    transparent
+  );
+}
+
+/* Paper texture for letters */
+.paper {
+  background-color: #fffaf3;
+  background-image: radial-gradient(
+      rgba(181, 31, 58, 0.05) 1px,
+      transparent 1px
+    ),
+    radial-gradient(rgba(116, 21, 45, 0.04) 1px, transparent 1px);
+  background-size: 22px 22px, 22px 22px;
+  background-position: 0 0, 11px 11px;
+}
+
+/* Skeleton shimmer */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: rgba(181, 31, 58, 0.07);
+}
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.6),
+    transparent
+  );
+  animation: shimmer 1.6s infinite;
+}
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Subtle grain overlay */
+.grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes draw-thread { from {stroke-dashoffset:1600} to {stroke-dashoffset:0} }
+.draw-thread {stroke-dasharray:1600;animation:draw-thread 2s ease both}
+button,a,input,textarea,select { -webkit-tap-highlight-color:transparent }
+:focus-visible {outline:2px solid #B51F3A;outline-offset:4px}
+button:disabled {cursor:not-allowed;opacity:.5}
+.letter-lines {background-image:repeating-linear-gradient(transparent,transparent 31px,rgba(116,21,45,.09) 31px,rgba(116,21,45,.09) 32px);line-height:32px}
+.bg-ink a {color:#EAA9B6}

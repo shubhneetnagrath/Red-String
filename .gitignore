@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env
+.env.local
+.env.*.local
+__pycache__/
+.pytest_cache/
+.venv/
+*.tsbuildinfo
+*.log
+uploads/
+
+*.sqlite
+*.sqlite-*

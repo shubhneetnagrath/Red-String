@@ -1,0 +1,23 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      ALLOWED_ORIGINS: http://localhost:3000
+      LETTERBOX_DB: /data/letterbox.sqlite
+    volumes:
+      - letterbox-data:/data
+    expose:
+      - '8000'
+    restart: unless-stopped
+  web:
+    build: .
+    ports:
+      - '3000:3000'
+    environment:
+      BACKEND_URL: http://backend:8000
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  letterbox-data:

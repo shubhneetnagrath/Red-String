@@ -1,0 +1,13 @@
+'use client';
+import {useEffect,useId,useRef,useState} from 'react';
+import {createPortal} from 'react-dom';
+import {motion,AnimatePresence} from 'framer-motion';
+import {X} from 'lucide-react';
+import {useMotionPref} from './ThreadProvider';
+export function Modal({open,onClose,children,title,maxWidth='max-w-lg'}:{open:boolean;onClose:()=>void;children:React.ReactNode;title?:string;maxWidth?:string}){
+ const {reduced}=useMotionPref();const [mounted,setMounted]=useState(false);const panel=useRef<HTMLDivElement>(null);const id=useId();const closeRef=useRef(onClose);closeRef.current=onClose;
+ useEffect(()=>setMounted(true),[]);
+ useEffect(()=>{if(!open||!mounted)return;const previous=document.activeElement as HTMLElement;const overflow=document.body.style.overflow;document.body.style.overflow='hidden';const timer=setTimeout(()=>panel.current?.focus(),40);const key=(e:KeyboardEvent)=>{if(e.key==='Escape'){e.stopPropagation();closeRef.current()}if(e.key==='Tab'){const elements=panel.current?.querySelectorAll<HTMLElement>('button:not(:disabled), a[href], input:not(:disabled), select, textarea, [tabindex="0"]');if(!elements?.length){e.preventDefault();return}const first=elements[0],last=elements[elements.length-1];if(e.shiftKey&&(document.activeElement===first||document.activeElement===panel.current)){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}};window.addEventListener('keydown',key);return()=>{clearTimeout(timer);document.body.style.overflow=overflow;window.removeEventListener('keydown',key);previous?.focus()}},[open,mounted]);
+ if(!mounted)return null;
+ return createPortal(<AnimatePresence>{open&&<motion.div className="fixed inset-0 z-[80] flex items-center justify-center p-4" initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}}><div className="absolute inset-0 bg-ink/40 backdrop-blur-sm" onClick={onClose}/><motion.div ref={panel} role="dialog" aria-modal="true" aria-labelledby={title?id:undefined} aria-label={title?undefined:'Thread details'} tabIndex={-1} initial={reduced?false:{opacity:0,scale:.96,y:16}} animate={{opacity:1,scale:1,y:0}} exit={{opacity:0,scale:.98,y:8}} transition={{duration:reduced?0:.25}} className={`relative z-10 w-full ${maxWidth} max-h-[88vh] overflow-y-auto rounded-3xl border border-crimson/10 bg-paper p-6 shadow-thread outline-none`}><div className="mb-4 flex items-center justify-between">{title&&<h2 id={id} className="font-display text-xl text-burgundy">{title}</h2>}<button aria-label="Close" onClick={onClose} className="ml-auto rounded-full p-2 text-burgundy/60 hover:bg-crimson/5"><X size={18}/></button></div>{children}</motion.div></motion.div>}</AnimatePresence>,document.body)
+}

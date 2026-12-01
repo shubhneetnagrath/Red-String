@@ -1,0 +1,194 @@
+[
+  {
+    "id": "q1",
+    "text": "Maybe we have already crossed paths.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q2",
+    "text": "Some people feel familiar before you know their name.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q3",
+    "text": "Not every coincidence is random.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q4",
+    "text": "Some conversations arrive at exactly the right time.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q5",
+    "text": "I miss the version of myself that didn't overthink everything.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q6",
+    "text": "I wish I could experience life without constantly predicting what happens next.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q7",
+    "text": "There is a particular loneliness in being understood too late.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q8",
+    "text": "I keep the windows open in case a conversation wanders in.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q9",
+    "text": "Every city I visit feels like a question I haven't finished asking.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q10",
+    "text": "Some doors are only opened by two people at once.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q11",
+    "text": "I remember the feeling of a place more than the place itself.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q12",
+    "text": "The right person at the wrong time is still the right person.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q13",
+    "text": "I collect coincidences the way other people collect stamps.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q14",
+    "text": "A stranger's song once kept me company for a whole winter.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q15",
+    "text": "I think the universe sends drafts before the final version.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q16",
+    "text": "What if the person you needed was always one thread away?",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q17",
+    "text": "I have unanswered letters to people I never met.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q18",
+    "text": "Comfort is a small, ordinary kind of magic.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q19",
+    "text": "We are all just timing wearing a costume.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q20",
+    "text": "I want to be the reason someone believes in good strangers again.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q21",
+    "text": "Memory is the only place I can still visit you.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q22",
+    "text": "The map was never the point. The meeting was.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q23",
+    "text": "I am learning to arrive before I overthink leaving.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "q24",
+    "text": "Some threads are invisible until you pull.",
+    "kind": "thought",
+    "author": "Red String editorial"
+  },
+  {
+    "id": "l1",
+    "text": "You were a stranger on a train platform and you lent me your charger for twenty minutes. We didn't exchange names. I think about you whenever my phone dies. Thank you for the small, unspectacular kindness. I hope life has been gentle with you.",
+    "kind": "letter",
+    "author": "Traveler 04"
+  },
+  {
+    "id": "l2",
+    "text": "How do you stay soft in a world that rewards being hard? I keep choosing tenderness and it keeps costing me. Is it worth it? Tell me honestly, stranger. I'm not looking for comfort. I'm looking for the truth from someone who doesn't owe me anything.",
+    "kind": "letter",
+    "author": "Soft Shell"
+  },
+  {
+    "id": "l3",
+    "text": "I moved cities and found the exact café from a dream I'd had years before — same crooked chair, same song on the radio. I sat there for an hour convinced the universe had a sense of humor. I never told anyone because it sounds insane. But you might understand.",
+    "kind": "letter",
+    "author": "Dreamer 11"
+  },
+  {
+    "id": "l4",
+    "text": "The version of you that overthinks the party is not the version people remember. They remember the laugh, the question you asked, the way you listened. Be a little more forgiving of the narrator in your head. He's doing his best and he's usually wrong about the ending.",
+    "kind": "letter",
+    "author": "Older Stranger"
+  },
+  {
+    "id": "l5",
+    "text": "My grandmother taught me to tie a knot that never comes undone. She said some connections are like that — they hold even when you can't see both ends. I lost her last year. I'm writing this so the knot outlives me. If you read this, you're holding one end now.",
+    "kind": "letter",
+    "author": "Knot Keeper"
+  },
+  {
+    "id": "l6",
+    "text": "The train was delayed and you chose the other car. For one second our eyes met through the glass and then you were gone. I'll never know if we'd have had the best conversation of our lives or nothing at all. Either way, thank you for the almost.",
+    "kind": "letter",
+    "author": "Window Seat"
+  },
+  {
+    "id": "l7",
+    "text": "Why do we feel most alive in the moments we can't keep? A sunset, a song, a stranger's laugh — the very fact that they end is what makes them glow. I can't stop thinking about this. Maybe that's the whole point. Maybe we're supposed to notice.",
+    "kind": "letter",
+    "author": "Ephemeral"
+  },
+  {
+    "id": "l8",
+    "text": "I hope one day I meet someone who already knows the references — the songs, the inside jokes, the weird little rituals — without me having to explain. Not a twin, just a familiar stranger. Someone the thread was always pulling me toward. I'm not in a rush. I just believe it's out there.",
+    "kind": "letter",
+    "author": "Believer"
+  }
+]
